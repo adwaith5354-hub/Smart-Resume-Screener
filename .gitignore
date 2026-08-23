@@ -1,6 +1,38 @@
-backend/venv/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+*.db
+*.sqlite
+venv/
+env/
+
+# Backend
 backend/__pycache__/
+backend/services/__pycache__/
 backend/*.sqlite3
 backend/sql_app.db
+backend/screener.db
+screener.db
+
+# Frontend
 frontend/node_modules/
 frontend/.next/
+frontend/out/
+
+# Test files
+test_*.pdf
+test_*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
